@@ -1,0 +1,1 @@
+El uso responsable de la información nos da las bases para una participación ciudadana útil y constructiva. Herramientas como Git nos enseñan el modelo ideal de cómo organizar esa participación: trabajando en equipo de manera transparente, respetando el aporte de los demás y construyendo juntos sobre un código o proyecto común, ya sea tecnológico o social.
